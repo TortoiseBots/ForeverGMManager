@@ -161,7 +161,7 @@ jobs:
               "footer": {"text": repo},
           }
           req = urllib.request.Request(
-              os.environ["DISCORD_WEBHOOK_URL"].split("?")[0] + "?thread_id=1576937753688412241",
+              os.environ["DISCORD_WEBHOOK_URL"].split("?")[0] + "?thread_id=1576938061080694947",
               data=json.dumps({"username": "ForeverGMManager Releases", "embeds": [embed]}).encode(),
               headers={"Content-Type": "application/json", "User-Agent": "ForeverGMManager-Release-Notifier/1.0"},
           )
