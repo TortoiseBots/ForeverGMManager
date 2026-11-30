@@ -32,5 +32,5 @@ jobs:
       test_command: |
         lua5.1 tests/core_spec.lua
         lua5.1 tests/lookup_spec.lua
-      discord_thread_id: "1576938061080694947"
+      discord_thread_id: ${{ vars.DISCORD_RELEASES_THREAD_ID }}
     secrets: inherit
