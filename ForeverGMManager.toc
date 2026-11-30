@@ -2,7 +2,7 @@
 ## Title: ForeverGMManager
 ## Notes: Compact GM command manager with searchable server-backed lookups for ForeverCore servers.
 ## Author: Sagiroth
-## Version: 1.0.0
+## Version: 1.0.1
 ## IconTexture: Interface\AddOns\ForeverGMManager\assets\icon
 ## SavedVariables: TortoiseGMManagerDB
 

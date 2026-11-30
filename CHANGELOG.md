@@ -2,6 +2,18 @@
 
 All notable changes to ForeverGMManager are documented here.
 
+## v1.0.1 (2026-11-30)
+
+## What's Changed
+* fix: give the AI changelog five minutes to answer by @Sagiroth in https://github.com/TortoiseBots/ForeverGMManager/pull/11
+* feat: releases via the shared workflow, with a Discord post by @Sagiroth in https://github.com/TortoiseBots/ForeverGMManager/pull/13
+* ci: Discord post number from a repository variable by @Sagiroth in https://github.com/TortoiseBots/ForeverGMManager/pull/14
+
+
+**Full Changelog**: https://github.com/TortoiseBots/ForeverGMManager/compare/v1.0.0...v1.0.1
+
+---
+
 ## v1.0.0 (2026-11-24)
 
 ### Commands & Presets
